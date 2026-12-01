@@ -1,74 +1,14 @@
 [
   {
+    "chapter": "Østensjø",
+    "timestamp": 1796114708000
+  },
+  {
     "chapter": "Trondheim",
     "timestamp": 1796063412000
   },
   {
     "chapter": "Bergen",
     "timestamp": 1796063411000
-  },
-  {
-    "chapter": "Hemnes",
-    "timestamp": 1796032810000
-  },
-  {
-    "chapter": "Frogn",
-    "timestamp": 1796032522000
-  },
-  {
-    "chapter": "Asker",
-    "timestamp": 1796032521000
-  },
-  {
-    "chapter": "Tromsø",
-    "timestamp": 1796032520000
-  },
-  {
-    "chapter": "Stavanger",
-    "timestamp": 1796032519000
-  },
-  {
-    "chapter": "Senja",
-    "timestamp": 1796032518000
-  },
-  {
-    "chapter": "Kongsvingerregionen",
-    "timestamp": 1796032517000
-  },
-  {
-    "chapter": "Bergen",
-    "timestamp": 1796032516000
-  },
-  {
-    "chapter": "Grimstad",
-    "timestamp": 1796032515000
-  },
-  {
-    "chapter": "Sagene",
-    "timestamp": 1796032514000
-  },
-  {
-    "chapter": "Grünerløkka",
-    "timestamp": 1796032513000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1796032512000
-  },
-  {
-    "chapter": "Bergen",
-    "timestamp": 1796032511000
-  },
-  {
-    "chapter": "Lørenskog",
-    "timestamp": 1796032510000
-  },
-  {
-    "chapter": "Ullensaker",
-    "timestamp": 1796032509000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1796032508000
   }
 ]
