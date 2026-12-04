@@ -1,26 +1,42 @@
 [
   {
-    "chapter": "Melhus",
-    "timestamp": 1796291710000
+    "chapter": "Bjerke",
+    "timestamp": 1796400608000
   },
   {
-    "chapter": "Grünerløkka",
-    "timestamp": 1796286311000
+    "chapter": "Stovner",
+    "timestamp": 1796392809000
   },
   {
-    "chapter": "Færder",
-    "timestamp": 1796286310000
+    "chapter": "St.",
+    "timestamp": 1796377508000
   },
   {
-    "chapter": "Ullern",
-    "timestamp": 1796286309000
+    "chapter": "Bergen",
+    "timestamp": 1796377507000
   },
   {
-    "chapter": "Grünerløkka",
-    "timestamp": 1796286308000
+    "chapter": "Bjerke",
+    "timestamp": 1796373912000
   },
   {
-    "chapter": "Nordre",
-    "timestamp": 1796286307000
+    "chapter": "Arendal",
+    "timestamp": 1796373912000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1796373911000
+  },
+  {
+    "chapter": "Bærum",
+    "timestamp": 1796373910000
+  },
+  {
+    "chapter": "Frogner",
+    "timestamp": 1796373909000
+  },
+  {
+    "chapter": "Tromsø",
+    "timestamp": 1796373908000
   }
 ]
