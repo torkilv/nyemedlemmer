@@ -1,6 +1,18 @@
 [
   {
     "chapter": "Gamle",
+    "timestamp": 1796479509000
+  },
+  {
+    "chapter": "Frogn",
+    "timestamp": 1796478909000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796478908000
+  },
+  {
+    "chapter": "Gamle",
     "timestamp": 1796469011000
   },
   {
@@ -34,13 +46,5 @@
   {
     "chapter": "Trondheim",
     "timestamp": 1796457616000
-  },
-  {
-    "chapter": "Bjerke",
-    "timestamp": 1796400608000
-  },
-  {
-    "chapter": "Stovner",
-    "timestamp": 1796392809000
   }
 ]
