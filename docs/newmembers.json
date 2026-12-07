@@ -1,5 +1,309 @@
 [
   {
+    "chapter": "Bergen",
+    "timestamp": 1796681424000
+  },
+  {
+    "chapter": "Vang",
+    "timestamp": 1796681423000
+  },
+  {
+    "chapter": "Grorud",
+    "timestamp": 1796681422000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1796681421000
+  },
+  {
+    "chapter": "Nordstrand",
+    "timestamp": 1796681420000
+  },
+  {
+    "chapter": "Indre",
+    "timestamp": 1796681419000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796681418000
+  },
+  {
+    "chapter": "Stavanger",
+    "timestamp": 1796681417000
+  },
+  {
+    "chapter": "Nordland",
+    "timestamp": 1796681416000
+  },
+  {
+    "chapter": "Stavanger",
+    "timestamp": 1796681415000
+  },
+  {
+    "chapter": "Hadeland",
+    "timestamp": 1796681414000
+  },
+  {
+    "chapter": "Bodø",
+    "timestamp": 1796681413000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1796681412000
+  },
+  {
+    "chapter": "Haugesund",
+    "timestamp": 1796681411000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1796681410000
+  },
+  {
+    "chapter": "Stavanger",
+    "timestamp": 1796681409000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1796681408000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1796671230000
+  },
+  {
+    "chapter": "Færder",
+    "timestamp": 1796671229000
+  },
+  {
+    "chapter": "Frogn",
+    "timestamp": 1796671228000
+  },
+  {
+    "chapter": "Indre",
+    "timestamp": 1796671226000
+  },
+  {
+    "chapter": "Fredrikstad",
+    "timestamp": 1796671225000
+  },
+  {
+    "chapter": "Horten",
+    "timestamp": 1796671224000
+  },
+  {
+    "chapter": "Bærum",
+    "timestamp": 1796671223000
+  },
+  {
+    "chapter": "Ringerike",
+    "timestamp": 1796671222000
+  },
+  {
+    "chapter": "Ullensvang",
+    "timestamp": 1796671221000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1796671220000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1796671219000
+  },
+  {
+    "chapter": "Lillehammer",
+    "timestamp": 1796671218000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1796671217000
+  },
+  {
+    "chapter": "Frogner",
+    "timestamp": 1796671216000
+  },
+  {
+    "chapter": "Haugesund",
+    "timestamp": 1796671215000
+  },
+  {
+    "chapter": "Østensjø",
+    "timestamp": 1796671214000
+  },
+  {
+    "chapter": "Bærum",
+    "timestamp": 1796671213000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1796671212000
+  },
+  {
+    "chapter": "Larvik",
+    "timestamp": 1796671211000
+  },
+  {
+    "chapter": "Vestvågøy",
+    "timestamp": 1796664314000
+  },
+  {
+    "chapter": "Rogaland",
+    "timestamp": 1796664313000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796664312000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1796664311000
+  },
+  {
+    "chapter": "Drammen",
+    "timestamp": 1796664309000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1796664308000
+  },
+  {
+    "chapter": "Hadeland",
+    "timestamp": 1796664307000
+  },
+  {
+    "chapter": "Bodø",
+    "timestamp": 1796656208000
+  },
+  {
+    "chapter": "Bærum",
+    "timestamp": 1796655609000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796655013000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796655012000
+  },
+  {
+    "chapter": "Sagene",
+    "timestamp": 1796655011000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1796655010000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1796655009000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1796655008000
+  },
+  {
+    "chapter": "Kongsvingerregionen",
+    "timestamp": 1796655007000
+  },
+  {
+    "chapter": "Malvik",
+    "timestamp": 1796650809000
+  },
+  {
+    "chapter": "Molde",
+    "timestamp": 1796650221000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1796650220000
+  },
+  {
+    "chapter": "Østensjø",
+    "timestamp": 1796650219000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796650218000
+  },
+  {
+    "chapter": "Grünerløkka",
+    "timestamp": 1796650217000
+  },
+  {
+    "chapter": "Holmestrand",
+    "timestamp": 1796650216000
+  },
+  {
+    "chapter": "Sandnes",
+    "timestamp": 1796650215000
+  },
+  {
+    "chapter": "Sandnes",
+    "timestamp": 1796650214000
+  },
+  {
+    "chapter": "Arendal",
+    "timestamp": 1796650213000
+  },
+  {
+    "chapter": "Nordstrand",
+    "timestamp": 1796650212000
+  },
+  {
+    "chapter": "Skien",
+    "timestamp": 1796650211000
+  },
+  {
+    "chapter": "Gjerdrum",
+    "timestamp": 1796650209000
+  },
+  {
+    "chapter": "Grünerløkka",
+    "timestamp": 1796645110000
+  },
+  {
+    "chapter": "Nesodden",
+    "timestamp": 1796645109000
+  },
+  {
+    "chapter": "Tinn",
+    "timestamp": 1796645108000
+  },
+  {
+    "chapter": "Horten",
+    "timestamp": 1796643309000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1796641531000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1796641530000
+  },
+  {
+    "chapter": "Nesodden",
+    "timestamp": 1796641529000
+  },
+  {
+    "chapter": "Troms",
+    "timestamp": 1796641528000
+  },
+  {
+    "chapter": "Nordstrand",
+    "timestamp": 1796641527000
+  },
+  {
+    "chapter": "Troms",
+    "timestamp": 1796641523000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1796641522000
+  },
+  {
     "chapter": "Rauma",
     "timestamp": 1796635211000
   },
