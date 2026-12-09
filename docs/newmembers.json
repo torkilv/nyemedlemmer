@@ -1,5 +1,45 @@
 [
   {
+    "chapter": "Nordstrand",
+    "timestamp": 1796822410000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796822409000
+  },
+  {
+    "chapter": "Strand",
+    "timestamp": 1796822408000
+  },
+  {
+    "chapter": "Grünerløkka",
+    "timestamp": 1796818210000
+  },
+  {
+    "chapter": "Vefsn",
+    "timestamp": 1796818209000
+  },
+  {
+    "chapter": "Frogn",
+    "timestamp": 1796818208000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1796810109000
+  },
+  {
+    "chapter": "Hamar",
+    "timestamp": 1796810108000
+  },
+  {
+    "chapter": "Tønsberg",
+    "timestamp": 1796805010000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1796805009000
+  },
+  {
     "chapter": "Gamle",
     "timestamp": 1796763625000
   },
@@ -58,89 +98,5 @@
   {
     "chapter": "Ålesund",
     "timestamp": 1796763610000
-  },
-  {
-    "chapter": "Arendal",
-    "timestamp": 1796735709000
-  },
-  {
-    "chapter": "Nes",
-    "timestamp": 1796732411000
-  },
-  {
-    "chapter": "Bjørnafjorden",
-    "timestamp": 1796732410000
-  },
-  {
-    "chapter": "Østensjø",
-    "timestamp": 1796732408000
-  },
-  {
-    "chapter": "Nordstrand",
-    "timestamp": 1796727610000
-  },
-  {
-    "chapter": "Sandefjord",
-    "timestamp": 1796723416000
-  },
-  {
-    "chapter": "Asker",
-    "timestamp": 1796723415000
-  },
-  {
-    "chapter": "Asker",
-    "timestamp": 1796723414000
-  },
-  {
-    "chapter": "Fredrikstad",
-    "timestamp": 1796723413000
-  },
-  {
-    "chapter": "Svalbard",
-    "timestamp": 1796723412000
-  },
-  {
-    "chapter": "Moss",
-    "timestamp": 1796723411000
-  },
-  {
-    "chapter": "Stavanger",
-    "timestamp": 1796723410000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1796723409000
-  },
-  {
-    "chapter": "Nesodden",
-    "timestamp": 1796717412000
-  },
-  {
-    "chapter": "Sandefjord",
-    "timestamp": 1796717411000
-  },
-  {
-    "chapter": "Nesodden",
-    "timestamp": 1796717409000
-  },
-  {
-    "chapter": "Trysil",
-    "timestamp": 1796717408000
-  },
-  {
-    "chapter": "Vestre",
-    "timestamp": 1796717111000
-  },
-  {
-    "chapter": "Frogner",
-    "timestamp": 1796717110000
-  },
-  {
-    "chapter": "Ullern",
-    "timestamp": 1796717109000
-  },
-  {
-    "chapter": "Nesodden",
-    "timestamp": 1796717108000
   }
 ]
