@@ -1,5 +1,65 @@
 [
   {
+    "chapter": "Gamle",
+    "timestamp": 1796763625000
+  },
+  {
+    "chapter": "Sortland",
+    "timestamp": 1796763623000
+  },
+  {
+    "chapter": "Arendal",
+    "timestamp": 1796763622000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1796763621000
+  },
+  {
+    "chapter": "Kristiansund",
+    "timestamp": 1796763620000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796763619000
+  },
+  {
+    "chapter": "Levanger",
+    "timestamp": 1796763618000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796763617000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1796763616000
+  },
+  {
+    "chapter": "Nes",
+    "timestamp": 1796763615000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796763614000
+  },
+  {
+    "chapter": "Stange",
+    "timestamp": 1796763613000
+  },
+  {
+    "chapter": "Sandefjord",
+    "timestamp": 1796763612000
+  },
+  {
+    "chapter": "Lillehammer",
+    "timestamp": 1796763611000
+  },
+  {
+    "chapter": "Ålesund",
+    "timestamp": 1796763610000
+  },
+  {
     "chapter": "Arendal",
     "timestamp": 1796735709000
   },
@@ -82,73 +142,5 @@
   {
     "chapter": "Nesodden",
     "timestamp": 1796717108000
-  },
-  {
-    "chapter": "Bergen",
-    "timestamp": 1796681424000
-  },
-  {
-    "chapter": "Vang",
-    "timestamp": 1796681423000
-  },
-  {
-    "chapter": "Grorud",
-    "timestamp": 1796681422000
-  },
-  {
-    "chapter": "Ullern",
-    "timestamp": 1796681421000
-  },
-  {
-    "chapter": "Nordstrand",
-    "timestamp": 1796681420000
-  },
-  {
-    "chapter": "Indre",
-    "timestamp": 1796681419000
-  },
-  {
-    "chapter": "Nordre",
-    "timestamp": 1796681418000
-  },
-  {
-    "chapter": "Stavanger",
-    "timestamp": 1796681417000
-  },
-  {
-    "chapter": "Nordland",
-    "timestamp": 1796681416000
-  },
-  {
-    "chapter": "Stavanger",
-    "timestamp": 1796681415000
-  },
-  {
-    "chapter": "Hadeland",
-    "timestamp": 1796681414000
-  },
-  {
-    "chapter": "Bodø",
-    "timestamp": 1796681413000
-  },
-  {
-    "chapter": "Asker",
-    "timestamp": 1796681412000
-  },
-  {
-    "chapter": "Haugesund",
-    "timestamp": 1796681411000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1796681410000
-  },
-  {
-    "chapter": "Stavanger",
-    "timestamp": 1796681409000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1796681408000
   }
 ]
