@@ -1,82 +1,82 @@
 [
   {
-    "chapter": "Ullensaker",
-    "timestamp": 1796909409000
+    "chapter": "Vestby",
+    "timestamp": 1796994308000
   },
   {
-    "chapter": "Gamle",
-    "timestamp": 1796901909000
-  },
-  {
-    "chapter": "Fredrikstad",
-    "timestamp": 1796901907000
-  },
-  {
-    "chapter": "Bergen",
-    "timestamp": 1796900411000
-  },
-  {
-    "chapter": "Frogner",
-    "timestamp": 1796898611000
-  },
-  {
-    "chapter": "Sandefjord",
-    "timestamp": 1796896834000
-  },
-  {
-    "chapter": "Nesodden",
-    "timestamp": 1796896832000
-  },
-  {
-    "chapter": "Vågan",
-    "timestamp": 1796896832000
-  },
-  {
-    "chapter": "Tønsberg",
-    "timestamp": 1796896831000
-  },
-  {
-    "chapter": "Agder",
-    "timestamp": 1796896829000
-  },
-  {
-    "chapter": "Lillestrøm",
-    "timestamp": 1796896828000
-  },
-  {
-    "chapter": "Grünerløkka",
-    "timestamp": 1796896827000
-  },
-  {
-    "chapter": "Nord-Aurdal",
-    "timestamp": 1796896821000
-  },
-  {
-    "chapter": "Haugesund",
-    "timestamp": 1796896820000
+    "chapter": "Bærum",
+    "timestamp": 1796992829000
   },
   {
     "chapter": "Drammen",
-    "timestamp": 1796896819000
+    "timestamp": 1796991010000
   },
   {
-    "chapter": "Bjerke",
-    "timestamp": 1796896818000
+    "chapter": "Drammen",
+    "timestamp": 1796991009000
   },
   {
-    "chapter": "Stavanger",
-    "timestamp": 1796896817000
+    "chapter": "MDG",
+    "timestamp": 1796984708000
   },
   {
-    "chapter": "Stjørdal",
-    "timestamp": 1796896815000
+    "chapter": "Halden",
+    "timestamp": 1796984411000
   },
   {
-    "chapter": "Frogner",
-    "timestamp": 1796896814000
+    "chapter": "MDG",
+    "timestamp": 1796984410000
+  },
+  {
+    "chapter": "MDG",
+    "timestamp": 1796984409000
+  },
+  {
+    "chapter": "MDG",
+    "timestamp": 1796984408000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796984121000
+  },
+  {
+    "chapter": "Fredrikstad",
+    "timestamp": 1796984120000
+  },
+  {
+    "chapter": "Holmestrand",
+    "timestamp": 1796984119000
   },
   {
     "chapter": "Vestre",
-    "timestamp": 1796896813000
+    "timestamp": 1796984118000
+  },
+  {
+    "chapter": "Nord-Gudbrandsdalen",
+    "timestamp": 1796984117000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1796984116000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1796984114000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1796984113000
+  },
+  {
+    "chapter": "Oppdal",
+    "timestamp": 1796984112000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1796984110000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1796984109000
   }
 ]
