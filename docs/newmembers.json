@@ -1,42 +1,82 @@
 [
   {
-    "chapter": "Nordstrand",
-    "timestamp": 1796822410000
+    "chapter": "Ullensaker",
+    "timestamp": 1796909409000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1796901909000
+  },
+  {
+    "chapter": "Fredrikstad",
+    "timestamp": 1796901907000
   },
   {
     "chapter": "Bergen",
-    "timestamp": 1796822409000
+    "timestamp": 1796900411000
   },
   {
-    "chapter": "Strand",
-    "timestamp": 1796822408000
+    "chapter": "Frogner",
+    "timestamp": 1796898611000
   },
   {
-    "chapter": "Grünerløkka",
-    "timestamp": 1796818210000
+    "chapter": "Sandefjord",
+    "timestamp": 1796896834000
   },
   {
-    "chapter": "Vefsn",
-    "timestamp": 1796818209000
+    "chapter": "Nesodden",
+    "timestamp": 1796896832000
   },
   {
-    "chapter": "Frogn",
-    "timestamp": 1796818208000
-  },
-  {
-    "chapter": "Asker",
-    "timestamp": 1796810109000
-  },
-  {
-    "chapter": "Hamar",
-    "timestamp": 1796810108000
+    "chapter": "Vågan",
+    "timestamp": 1796896832000
   },
   {
     "chapter": "Tønsberg",
-    "timestamp": 1796805010000
+    "timestamp": 1796896831000
   },
   {
-    "chapter": "Asker",
-    "timestamp": 1796805009000
+    "chapter": "Agder",
+    "timestamp": 1796896829000
+  },
+  {
+    "chapter": "Lillestrøm",
+    "timestamp": 1796896828000
+  },
+  {
+    "chapter": "Grünerløkka",
+    "timestamp": 1796896827000
+  },
+  {
+    "chapter": "Nord-Aurdal",
+    "timestamp": 1796896821000
+  },
+  {
+    "chapter": "Haugesund",
+    "timestamp": 1796896820000
+  },
+  {
+    "chapter": "Drammen",
+    "timestamp": 1796896819000
+  },
+  {
+    "chapter": "Bjerke",
+    "timestamp": 1796896818000
+  },
+  {
+    "chapter": "Stavanger",
+    "timestamp": 1796896817000
+  },
+  {
+    "chapter": "Stjørdal",
+    "timestamp": 1796896815000
+  },
+  {
+    "chapter": "Frogner",
+    "timestamp": 1796896814000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1796896813000
   }
 ]
