@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "chapter": "Ullern",
+    "timestamp": 1797251413000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1797245408000
+  },
+  {
+    "chapter": "Orkland",
+    "timestamp": 1797245124000
+  },
+  {
+    "chapter": "Frogner",
+    "timestamp": 1797245123000
+  },
+  {
+    "chapter": "Ringerike",
+    "timestamp": 1797245122000
+  },
+  {
+    "chapter": "Malvik",
+    "timestamp": 1797245121000
+  },
+  {
+    "chapter": "Østensjø",
+    "timestamp": 1797245120000
+  },
+  {
+    "chapter": "Bjerke",
+    "timestamp": 1797245119000
+  },
+  {
+    "chapter": "Frogner",
+    "timestamp": 1797245118000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1797245117000
+  },
+  {
+    "chapter": "Bærum",
+    "timestamp": 1797245116000
+  },
+  {
+    "chapter": "Sunnfjord",
+    "timestamp": 1797245115000
+  },
+  {
+    "chapter": "Bjerke",
+    "timestamp": 1797245114000
+  },
+  {
+    "chapter": "Kristiansand",
+    "timestamp": 1797245113000
+  },
+  {
+    "chapter": "Sandnes",
+    "timestamp": 1797245112000
+  },
+  {
+    "chapter": "Sandnes",
+    "timestamp": 1797245111000
+  }
+]
