@@ -1,66 +1,30 @@
 [
   {
-    "chapter": "Ullern",
-    "timestamp": 1797251413000
-  },
-  {
-    "chapter": "Bergen",
-    "timestamp": 1797245408000
-  },
-  {
-    "chapter": "Orkland",
-    "timestamp": 1797245124000
-  },
-  {
-    "chapter": "Frogner",
-    "timestamp": 1797245123000
-  },
-  {
-    "chapter": "Ringerike",
-    "timestamp": 1797245122000
-  },
-  {
-    "chapter": "Malvik",
-    "timestamp": 1797245121000
-  },
-  {
-    "chapter": "Østensjø",
-    "timestamp": 1797245120000
-  },
-  {
-    "chapter": "Bjerke",
-    "timestamp": 1797245119000
-  },
-  {
-    "chapter": "Frogner",
-    "timestamp": 1797245118000
+    "chapter": "Bodø",
+    "timestamp": 1797325231000
   },
   {
     "chapter": "Vestre",
-    "timestamp": 1797245117000
+    "timestamp": 1797325224000
   },
   {
     "chapter": "Bærum",
-    "timestamp": 1797245116000
+    "timestamp": 1797325223000
   },
   {
-    "chapter": "Sunnfjord",
-    "timestamp": 1797245115000
+    "chapter": "Hamarøy",
+    "timestamp": 1797325222000
   },
   {
-    "chapter": "Bjerke",
-    "timestamp": 1797245114000
+    "chapter": "Lier",
+    "timestamp": 1797325221000
   },
   {
-    "chapter": "Kristiansand",
-    "timestamp": 1797245113000
+    "chapter": "Asker",
+    "timestamp": 1797325219000
   },
   {
-    "chapter": "Sandnes",
-    "timestamp": 1797245112000
-  },
-  {
-    "chapter": "Sandnes",
-    "timestamp": 1797245111000
+    "chapter": "Trøndelag",
+    "timestamp": 1797325218000
   }
 ]
