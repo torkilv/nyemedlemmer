@@ -1,30 +1,38 @@
 [
   {
-    "chapter": "Bodø",
-    "timestamp": 1797325231000
+    "chapter": "Frogner",
+    "timestamp": 1797426914000
+  },
+  {
+    "chapter": "Bergen",
+    "timestamp": 1797426912000
+  },
+  {
+    "chapter": "Grünerløkka",
+    "timestamp": 1797426908000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1797409833000
   },
   {
     "chapter": "Vestre",
-    "timestamp": 1797325224000
+    "timestamp": 1797409832000
   },
   {
-    "chapter": "Bærum",
-    "timestamp": 1797325223000
+    "chapter": "Sagene",
+    "timestamp": 1797409831000
   },
   {
-    "chapter": "Hamarøy",
-    "timestamp": 1797325222000
+    "chapter": "Ringsaker",
+    "timestamp": 1797409830000
   },
   {
-    "chapter": "Lier",
-    "timestamp": 1797325221000
+    "chapter": "Trondheim",
+    "timestamp": 1797409829000
   },
   {
-    "chapter": "Asker",
-    "timestamp": 1797325219000
-  },
-  {
-    "chapter": "Trøndelag",
-    "timestamp": 1797325218000
+    "chapter": "Sarpsborg",
+    "timestamp": 1797409827000
   }
 ]
