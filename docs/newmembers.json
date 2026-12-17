@@ -1,5 +1,41 @@
 [
   {
+    "chapter": "Rauma",
+    "timestamp": 1797500121000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1797500120000
+  },
+  {
+    "chapter": "Molde",
+    "timestamp": 1797500119000
+  },
+  {
+    "chapter": "Vestre",
+    "timestamp": 1797500116000
+  },
+  {
+    "chapter": "Asker",
+    "timestamp": 1797500115000
+  },
+  {
+    "chapter": "Østensjø",
+    "timestamp": 1797500111000
+  },
+  {
+    "chapter": "Gjerdrum",
+    "timestamp": 1797500110000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1797500109000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1797500108000
+  },
+  {
     "chapter": "Frogner",
     "timestamp": 1797426914000
   },
@@ -10,29 +46,5 @@
   {
     "chapter": "Grünerløkka",
     "timestamp": 1797426908000
-  },
-  {
-    "chapter": "Nordre",
-    "timestamp": 1797409833000
-  },
-  {
-    "chapter": "Vestre",
-    "timestamp": 1797409832000
-  },
-  {
-    "chapter": "Sagene",
-    "timestamp": 1797409831000
-  },
-  {
-    "chapter": "Ringsaker",
-    "timestamp": 1797409830000
-  },
-  {
-    "chapter": "Trondheim",
-    "timestamp": 1797409829000
-  },
-  {
-    "chapter": "Sarpsborg",
-    "timestamp": 1797409827000
   }
 ]
