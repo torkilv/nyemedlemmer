@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "chapter": "Sogndal",
+    "timestamp": 1797844518000
+  },
+  {
+    "chapter": "Nordre",
+    "timestamp": 1797844517000
+  },
+  {
+    "chapter": "Aurland",
+    "timestamp": 1797844516000
+  },
+  {
+    "chapter": "Ullern",
+    "timestamp": 1797844515000
+  },
+  {
+    "chapter": "Gamle",
+    "timestamp": 1797844514000
+  },
+  {
+    "chapter": "St.",
+    "timestamp": 1797844513000
+  },
+  {
+    "chapter": "Molde",
+    "timestamp": 1797844512000
+  },
+  {
+    "chapter": "Hadsel",
+    "timestamp": 1797844511000
+  },
+  {
+    "chapter": "Trondheim",
+    "timestamp": 1797844510000
+  },
+  {
+    "chapter": "Nesodden",
+    "timestamp": 1797844509000
+  },
+  {
+    "chapter": "Sogndal",
+    "timestamp": 1797844507000
+  }
+]
